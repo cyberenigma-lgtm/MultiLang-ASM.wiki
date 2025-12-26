@@ -1,6 +1,6 @@
 # PRETTY Mode - Reverse Translation
 
-PRETTY mode allows you to view standard NASM assembly in any of the 10 supported languages.
+PRETTY mode allows you to view standard NASM assembly in any of the 11 supported languages.
 
 ---
 
@@ -10,10 +10,10 @@ PRETTY mode allows you to view standard NASM assembly in any of the 10 supported
 
 ### Use Cases
 
-1. **Learning** - Study existing ASM code in your language
-2. **Code Review** - Review code in your preferred language
-3. **Collaboration** - International teams viewing same code differently
-4. **Documentation** - Generate language-specific documentation
+1.  **Learning** - Study existing ASM code in your language
+2.  **Code Review** - Review code in your preferred language
+3.  **Collaboration** - International teams viewing same code differently
+4.  **Documentation** - Generate language-specific documentation
 
 ---
 
@@ -78,13 +78,19 @@ python mlasm.py ar program.asm program_ar.masm --reverse
 ```
 Result: `mov` → `نقل`, `add` → `جمع`
 
+### Portuguese
+```bash
+python mlasm.py pt program.asm program_pt.masm --reverse
+```
+Result: `mov` → `mover`, `add` → `somar`, `jmp` → `desviar`
+
 ---
 
 ## 📊 Coverage
 
 ### v0.3 - Full Coverage
 
-All 10 languages now have complete PRETTY mapping:
+All 11 languages now have complete PRETTY mapping:
 
 | Language | Mappings | Status |
 |----------|----------|--------|
@@ -98,6 +104,7 @@ All 10 languages now have complete PRETTY mapping:
 | Indonesian | 50+ | ✅ Complete |
 | Chinese | 50+ | ✅ Complete |
 | Japanese | 60+ | ✅ Complete |
+| Portuguese | 80+ | ✅ Complete |
 
 ---
 
@@ -121,13 +128,12 @@ PRETTY = {
         "jmp": "sauter",
         # ... 60+ more
     },
-    # ... all 10 languages
+    # ... all 11 languages
 }
 ```
 
 ### Translation Process
 
-1. Parse input ASM line by line
 2. Identify mnemonics
 3. Look up in PRETTY table for target language
 4. Replace with native equivalent

@@ -1,6 +1,6 @@
 # Supported Languages
 
-MultiLang-ASM currently supports **10 languages** with full instruction mapping and reverse translation.
+MultiLang-ASM currently supports **11 languages** with full instruction mapping and reverse translation.
 
 ---
 
@@ -18,6 +18,7 @@ MultiLang-ASM currently supports **10 languages** with full instruction mapping 
 | 🇮🇩 Bahasa Indonesia | `id` | ✅ Complete | 80+ | ✅ Full |
 | 🇨🇳 中文 (Chinese) | `zh` | ✅ Complete | 80+ | ✅ Full |
 | 🇯🇵 日本語 (Japanese) | `ja` | ✅ Complete | 80+ | ✅ Full |
+| 🇧🇷 Português (Portuguese-BR) | `pt` | ✅ Complete | 80+ | ✅ Full |
 
 ---
 
@@ -35,6 +36,7 @@ Each language has a complete instruction reference:
 - [Bahasa](https://github.com/cyberenigma-lgtm/MultiLang-ASM/blob/main/docs/INSTRUCCIONES_ID.md)
 - [中文](https://github.com/cyberenigma-lgtm/MultiLang-ASM/blob/main/docs/INSTRUCCIONES_ZH.md)
 - [日本語](https://github.com/cyberenigma-lgtm/MultiLang-ASM/blob/main/docs/INSTRUCCIONES_JA.md)
+- [Português](https://github.com/cyberenigma-lgtm/MultiLang-ASM/blob/main/docs/MULTILANG_ASM_PTBR.md)
 
 ---
 
@@ -75,7 +77,7 @@ Want to add support for your language? We welcome contributions!
 
 ## ✅ Support Status
 
-All 10 languages have:
+All 11 languages have:
 - ✅ Complete instruction mapping (80+ instructions)
 - ✅ PRETTY reverse mode
 - ✅ Full documentation

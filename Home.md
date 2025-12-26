@@ -6,7 +6,7 @@
 
 ## 🚀 Quick Links
 
-- **[Supported Languages](Supported-Languages)** - Full list of 10 supported languages
+- **[Supported Languages](Supported-Languages)** - Full list of 11 supported languages
 - **[How to Use](How-to-Use)** - Installation and basic usage guide
 - **[PRETTY Mode](PRETTY-Mode)** - Reverse translation feature
 - **[Examples](Examples)** - Code examples in all languages
@@ -49,7 +49,7 @@ This project removes artificial linguistic barriers and opens systems programmin
 
 ## ✨ Key Features
 
-- 🌍 **10 Languages** - Spanish, French, German, Italian, Arabic, Russian, Korean, Indonesian, Chinese, Japanese
+- 🌍 **11 Languages** - Spanish, French, German, Italian, Arabic, Russian, Korean, Indonesian, Chinese, Japanese, Portuguese
 - 🔄 **Reversible** - View standard ASM in any language
 - ⚡ **Fast** - Instant translation
 - 🛠️ **Compatible** - 100% NASM/FASM/GAS compatible
@@ -60,7 +60,7 @@ This project removes artificial linguistic barriers and opens systems programmin
 ## 🎯 Current Version: v0.3
 
 **Latest features:**
-- ✅ 10 languages fully supported
+- ✅ 11 languages fully supported
 - ✅ 80+ instructions per language
 - ✅ Complete PRETTY reverse mapping
 - ✅ Bidirectional translation

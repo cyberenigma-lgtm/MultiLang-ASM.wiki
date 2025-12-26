@@ -1,6 +1,6 @@
 # Code Examples
 
-Complete code examples in all 10 supported languages.
+Complete code examples in all 11 supported languages.
 
 ---
 
@@ -276,6 +276,42 @@ _開始:
     移動 rax, 60
     移動 rdi, 0
     システムコール
+```
+
+---
+
+## 🇧🇷 Portuguese Example
+
+### Hello World (Linux x86_64)
+```asm
+; ola.masm
+secao .dados
+    mensagem db 'Olá Mundo!', 0xA
+    tamanho equ $ - mensagem
+
+secao .texto
+global _inicio
+
+_inicio:
+    ; write(1, mensagem, tamanho)
+    mover rax, 1
+    mover rdi, 1
+    mover rsi, mensagem
+    mover rdx, tamanho
+    chamada_sistema
+    
+    ; exit(0)
+    mover rax, 60
+    mover rdi, 0
+    chamada_sistema
+```
+
+**Usage:**
+```bash
+python mlasm.py pt ola.masm ola.asm
+nasm -f elf64 ola.asm
+ld ola.o -o ola
+./ola
 ```
 
 ---
